@@ -1,0 +1,5 @@
+$ systemctl is-active cron
+active
+$ sudo crontab -l
+30 2 * * * /home/zunoon/csc4726-final-2312405/backup.sh sales405
+30 2 * * * /home/zunoon/csc4726-final-2312405/backup.sh hr405
