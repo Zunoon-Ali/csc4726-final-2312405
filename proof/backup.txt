@@ -1,0 +1,11 @@
+$ sudo bash /mnt/e/MyProjects/csc4726-final-2312405/backup.sh
+Usage: sudo ./backup.sh team
+Exit status: 1
+$ sudo bash /mnt/e/MyProjects/csc4726-final-2312405/backup.sh nothing
+/srv/nothing does not exist
+Exit status: 1
+$ sudo bash /mnt/e/MyProjects/csc4726-final-2312405/backup.sh sales405
+Backup saved to /srv/backups/sales405_2026-12-31.tar.gz
+$ sudo tar -tzf /srv/backups/sales405_DATE.tar.gz
+srv/sales405/
+srv/sales405/target.txt
