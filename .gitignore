@@ -1,0 +1,9 @@
+*.log
+*.tar.gz
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_ed25519*
+tmp/
