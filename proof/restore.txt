@@ -1,0 +1,10 @@
+$ sudo rm /srv/sales405/target.txt
+$ ls -l /srv/sales405
+total 0
+$ sudo tar -xzf /srv/backups/sales405_DATE.tar.gz -C / srv/sales405/target.txt
+$ ls -l /srv/sales405
+total 4
+-rw-rw---- 1 ali405 sales405 33 Dec 31 21:05 target.txt
+$ cat /srv/sales405/target.txt
+sales target 100
+checked by sara
