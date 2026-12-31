@@ -1,0 +1,9 @@
+$ id ali405; id sara405; id omar405; id zara405
+uid=1001(ali405) gid=1001(sales405) groups=1001(sales405)
+uid=1002(sara405) gid=1001(sales405) groups=1001(sales405)
+uid=1003(omar405) gid=1002(hr405) groups=1002(hr405)
+uid=1004(zara405) gid=1002(hr405) groups=1002(hr405)
+$ ls -ld /srv/sales405 /srv/hr405 /srv/backups
+drwx------ 2 root root     4096 Dec 31 21:04 /srv/backups
+drwxrws--- 2 root hr405    4096 Dec 31 21:04 /srv/hr405
+drwxrws--- 2 root sales405 4096 Dec 31 21:04 /srv/sales405
