@@ -1,0 +1,8 @@
+$ sudo -u ali405 bash -c "umask 0007; echo sales target 100 > /srv/sales405/target.txt"
+$ sudo -u sara405 bash -c "echo checked by sara >> /srv/sales405/target.txt"
+$ sudo -u omar405 ls /srv/sales405
+ls: cannot open directory '/srv/sales405': Permission denied
+Exit status: 2
+$ ls -l /srv/sales405
+total 4
+-rw-rw---- 1 ali405 sales405 33 Dec 31 21:05 target.txt
